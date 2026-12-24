@@ -213,6 +213,13 @@ footer {
   }
 }
 
+.sem .sem-summary {
+  padding: 5px 20px;
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: #b7fc73;
+}
+
 .home {
   padding: 10px;
   margin-top: 10px;
