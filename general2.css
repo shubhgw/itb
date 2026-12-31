@@ -1,0 +1,526 @@
+/* 
+
+availabel fonts : Bakbak One , Bebas Neue , Black Ops One , Bodoni Moda, Bungee spice, caveat, crepster, germania one, great vibes, ibm plex mono, iceland, italianno, kaushan script, kranky , libre barcode 39 text, micro 5 charted, orbitron, pacifico, playfair display, playwrite de grund, playwrite vn, poppins, sofia, yuyu, zeyada, bricolage, grotesque, dm sans, philosopher, fjalla one , kelly slab, metrophobic, rochester, saira condensed, sirin stencil, ubuntu mono,
+*/
+
+:root {
+  --color1: #fcffff; /* tis por bg */
+  --color2: #eafbff; /* tis layer 1 */
+  --color3: #282828; /* tis is border color */
+  --color4: #c1f1fc; /* hover color & for some l1 */
+  --color5: #000000; /* tis por text */
+}
+
+* {
+  font-family: "DM Sans";
+  padding: 0px;
+  margin: 0px;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  background-color: var(--color1);
+  padding: 10px;
+  min-height: 900px;
+}
+
+.flexed {
+  display: flex;
+  flex-direction: row;
+  /* justify-content: center;  */
+  align-items: center;
+}
+
+header {
+  display: flex;
+  background-color: var(--color2);
+  /* padding: 10px 14px; */
+  padding: 15px 20px;
+  border: 2px solid var(--color3);
+  border-radius: 20px;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+#batch {
+  font-weight: bold;
+  font-size: 25px;
+  font-family: "Bricolage Grotesque";
+}
+
+#wcelogo {
+  width: 30px;
+}
+
+.leftheader {
+  column-gap: 10px;
+}
+
+.rightheader {
+  gap: 12px;
+
+  img {
+    width: 30px;
+  }
+  #supportus {
+    background-color: rgb(255, 172, 172);
+  }
+  #supportus:hover {
+    background-color: rgb(254, 66, 66);
+  }
+
+  a {
+    column-gap: 5px;
+    text-decoration: none;
+    padding: 2px 20px;
+    border-radius: 20px;
+    border: 1px solid var(--color3);
+    color: var(--color5);
+    transition: all 0.3s;
+
+    span {
+      font-size: 18px;
+    }
+  }
+
+  a:hover {
+    background-color: var(--color4);
+    scale: 1.05;
+  }
+
+  #themetoggle {
+    background-color: transparent;
+    border-radius: 10px;
+    border: 1px solid var(--color3);
+    padding: 0px 5px;
+    img {
+      width: 25px;
+    }
+  }
+  #date,
+  #contact {
+    border-radius: 10px;
+    border: 1px solid var(--color3);
+    padding: 2px 7px;
+  }
+  #contact {
+    padding: 2px 20px;
+    border-radius: 20px;
+    column-gap: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+
+    span {
+      font-size: 18px;
+    }
+  }
+  #contact:hover {
+    background-color: var(--color1);
+    scale: 1.03;
+  }
+}
+
+.tcl {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tcl a {
+  column-gap: 5px;
+  text-decoration: none;
+  padding: 2px 15px;
+  border-radius: 15px;
+  /* border: 1px solid var(--color3); */
+  background-color: var(--color4);
+  color: var(--color5);
+  transition: all 0.3s;
+  font-size: 20px;
+  /* font-family: "Bricolage Grotesque"; */
+
+  img {
+    width: 40px;
+  }
+}
+
+.tcl a:hover {
+  /* background-color: var(--color1); */
+  border-radius: 20px;
+  /* font-weight: bold; */
+  scale: 1.05;
+}
+
+img {
+  width: 30px;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px 5px;
+  gap: 10px;
+  p {
+    font-size: 15px;
+    /* background-color: var(--color4); */
+    border-radius: 10px;
+    padding: 5px 20px;
+    /* font-weight: bold; */
+    text-align: center;
+    transition: all 0.3s;
+    width: 75%;
+  }
+
+  p:hover {
+    font-weight: bold;
+  }
+}
+
+.upnots {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 10px 0px;
+}
+
+.updates {
+  flex: 1;
+  background-color: var(--color2);
+  padding: 20px 20px;
+  border: 1px solid var(--color3);
+  border-radius: 10px;
+  /* margin: 10px 0px; */
+  gap: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.update {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  border-radius: 10px;
+  transition: all 0.5s;
+}
+
+.notifications {
+  flex: 1;
+  background-color: var(--color2);
+  padding: 20px 20px;
+  border: 1px solid var(--color3);
+  border-radius: 10px;
+  display: flex;
+  /* margin: 10px 0px; */
+  flex-direction: column;
+  align-items: flex-start;
+  /* cursor: pointer; */
+
+  #notifications-summary {
+    margin-bottom: 10px;
+    background-color: var(--color4);
+    padding: 5px;
+    margin-left: -5px;
+    padding-right: 15px;
+    border-radius: 10px;
+  }
+
+  .notification {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* margin-top: 5px; */
+    margin-left: -5px;
+    gap: 5px;
+    /* background-color: var(--color4); */
+    padding: 2px 5px;
+    border-radius: 10px;
+    transition: all 0.5s;
+  }
+  .notification:hover {
+    scale: 1.03;
+    /* font-weight: bold; */
+  }
+}
+.sems:hover {
+  cursor: pointer;
+}
+
+.sem .sem-summary {
+  padding: 10px 20px;
+  border: 1px solid var(--color5);
+  border-radius: 10px;
+  background-color: var(--color2);
+  margin: 4px 0px;
+}
+
+.home {
+  padding: 15px;
+  margin-top: 10px;
+  background-color: var(--color2);
+  /* min-height: 200px; */
+  border-radius: 15px;
+  border: 1px solid var(--color3);
+
+  span {
+    justify-content: center;
+
+    a {
+      display: flex;
+      align-items: center;
+    }
+  }
+}
+
+summary {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+  column-gap: 5px;
+  font-weight: bold;
+  font-size: 18px;
+
+  span {
+    text-align: left;
+  }
+
+  img {
+    width: 30px;
+  }
+}
+details {
+  interpolate-size: allow-keywords;
+}
+
+details::details-content {
+  height: 0;
+  overflow: clip;
+  transition:
+    height 300ms ease,
+    content-visibility 300ms allow-discrete;
+}
+
+details[open]::details-content {
+  height: auto;
+}
+
+.studydata {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: var(--color2);
+  /* min-height: 200px; */
+  border-radius: 10px;
+  border: 1px solid var(--color3);
+  row-gap: 10px;
+
+  .sub {
+    border-radius: 10px;
+    background-color: var(--color1);
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: all 0.3s;
+
+    a {
+      border: 0px;
+    }
+  }
+  .sub:hover {
+    background-color: var(--color4);
+  }
+}
+
+.subname {
+  font-weight: bold;
+  /* font-family: "Bricolage Grotesque"; */
+  font-size: 20px;
+}
+
+.dlink {
+  display: flex;
+  text-decoration: none;
+  color: var(--color5);
+  margin: 10px;
+  gap: 5px;
+  align-items: center;
+  transition: all 0.3s;
+}
+
+.dlink:hover {
+  font-weight: bold;
+}
+
+.foldername {
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  gap: 5px;
+  p {
+    font-weight: bold;
+  }
+}
+
+.folder {
+  background-color: var(--color1);
+  border-radius: 10px;
+  border: 1px solid var(--color3);
+  padding: 10px;
+  margin: 10px;
+}
+@media only screen and (max-width: 320px) {
+  .tcl a {
+    width: 100% !important;
+  }
+  .rightheader a,
+  button {
+    width: 99%;
+    gap: 10px;
+  }
+}
+@media only screen and (max-width: 460px) {
+  .tcl {
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+  }
+  header {
+    padding: 15px 10px !important;
+  }
+  .tcl a {
+    width: 230px;
+    gap: 10px;
+  }
+  #batch {
+    /* font-size: 5vw; */
+    text-align: center;
+  }
+
+  summary .subname {
+    text-align: left;
+  }
+}
+
+@media only screen and (max-width: 570px) {
+  body {
+    padding: 7px;
+  }
+  header {
+    border-radius: 20px;
+    padding: 10px;
+  }
+  .notifications,
+  .updates,
+  .home,
+  .sem-summary {
+    padding: 10px !important;
+  }
+  .tcl {
+    padding: 0px !important;
+  }
+  .folder {
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+  .dlink {
+    margin: 10px !important;
+  }
+
+  .leftheader {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    #wcelogo {
+      width: 40px;
+    }
+  }
+  .rightheader {
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    img {
+      width: 25px;
+    }
+    a,
+    #contact {
+      padding: 3px 10px;
+    }
+    a span {
+      font-size: 17px;
+    }
+
+    #contact span {
+      font-size: 17px;
+    }
+  }
+
+  .tcl {
+    align-items: center;
+    justify-content: end;
+    a {
+      font-size: 17px;
+      padding: 3px 10px;
+    }
+    a img {
+      width: 25px;
+    }
+  }
+
+  .studydata {
+    padding: 10px;
+  }
+
+  .subname {
+    font-size: 17px;
+    padding: 2px 5px;
+    text-align: right;
+  }
+
+  .folder {
+    img {
+      width: 20px;
+    }
+  }
+
+  .dlink {
+    font-size: 15px;
+    margin: 5px;
+    img {
+      width: 20px;
+    }
+  }
+
+  footer p {
+    width: 90%;
+  }
+}
+
+@media only screen and (max-width: 715px) {
+  .upnots {
+    flex-direction: column;
+  }
+}
+
+@media only screen and (max-width: 960px) {
+  header {
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 20px;
+    row-gap: 15px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .tcl {
+    gap: 10px;
+  }
+}
